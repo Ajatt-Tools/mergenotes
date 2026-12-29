@@ -28,7 +28,7 @@ jobs:
           cache: pip
 
       - name: Install Qt dependencies
-        uses: awalsh128/cache-apt-pkgs-action@9b0ebd2696a96af6cadc7d8863f1facc97353a82
+        uses: awalsh128/cache-apt-pkgs-action@e2386ded6683564b40299d8b8e2ecd74275cd899
         with:
           packages: libegl1 libopengl0 libxkbcommon0
           version: 1.0
